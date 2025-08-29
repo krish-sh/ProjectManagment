@@ -1,0 +1,20 @@
+{
+  "name": "projectmanagment",
+  "version": "1.0.0",
+  "description": "a projectmanagmnet webApp",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "backend",
+    "API",
+    "creation"
+  ],
+  "author": "Krish sharma",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
