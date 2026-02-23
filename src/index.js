@@ -1,11 +1,20 @@
 import dotenv from "dotenv";
-
 dotenv.config({
   path: "./.env",
 });
 
-let myUsername = process.env.name;
+import connectDB from "./db/index.js";
+import app from "./app.js";
 
-console.log("value: ", myUsername);
+const port = process.env.PORT || 3000;
 
-console.log("Start backend project.");
+connectDB()
+  .then(() => {
+    app.listen(port, () => {
+      console.log(`Example app listening on port  http://localhost:${port}`);
+    });
+  })
+  .catch((err) => {
+    console.log("MongooDB connection error", err);
+    process.exit(1);
+  });
