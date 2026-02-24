@@ -1,4 +1,4 @@
-import User from "../modules/user.models.js";
+import { User } from "../modules/user.models.js";
 import { ApiResponse } from "../utils/api-response.js";
 import { ApiError } from "../utils/api-error.js";
 import { AsyncHandler } from "../utils/async-handler.js";
@@ -249,7 +249,7 @@ const refreshAccessToken = AsyncHandler(async (req, res) => {
     if (incomingResfreshToken !== user.refreshToken) {
       throw new ApiError(401, "Token is expired");
     }
-    
+
     const { accessToken, refreshToken: newRefreshToken } =
       await generateAccessAndRefreshToken(user._id);
 
