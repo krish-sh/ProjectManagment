@@ -1,6 +1,6 @@
-import { User } from "../modules/user.models.js";
-import { Project } from "../modules/project.models.js";
-import { projectMember } from "../modules/projectmember.models.js";
+import { User } from "../models/user.models.js";
+import { Project } from "../models/project.models.js";
+import { projectMember } from "../models/projectmember.models.js";
 import { ApiResponse } from "../utils/api-response.js";
 import { ApiError } from "../utils/api-error.js";
 import { AsyncHandler } from "../utils/async-handler.js";
