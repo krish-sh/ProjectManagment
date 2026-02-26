@@ -83,6 +83,21 @@ const addMemberToProjectValidator = () => {
   ];
 };
 
+const createTaskValidator = () => {
+  return [
+    body("title").notEmpty().withMessage("Title is required"),
+    body("description").optional(),
+    body("attachement").optional(),
+  ];
+};
+
+const addSubTaskValidator = () => {
+  return [
+    body("title").notEmpty().withMessage("Title is required"),
+    body("task").notEmpty().withMessage("task is required"),
+  ];
+};
+
 export {
   userRegisterValid,
   userLoginValid,
@@ -91,4 +106,6 @@ export {
   userResetForgotPasswordValidator,
   createProjectValidator,
   addMemberToProjectValidator,
+  createTaskValidator,
+  addSubTaskValidator,
 };
